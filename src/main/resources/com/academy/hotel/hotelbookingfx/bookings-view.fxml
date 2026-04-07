@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+
+<?import javafx.scene.control.cell.PropertyValueFactory?>
+<VBox prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.academy.hotel.hotelbookingfx.controller.BookingController">
+   <children>
+      <HBox prefHeight="100.0" prefWidth="200.0">
+         <children>
+            <Label text="Label" />
+            <ComboBox prefWidth="150.0" />
+            <Separator prefWidth="200.0" />
+            <Button onAction="#handleAddBooking" mnemonicParsing="false" text="Новое бронирование" />
+         </children>
+      </HBox>
+      <TableView fx:id="bookingsTable" prefHeight="200.0" prefWidth="200.0">
+        <columns>
+            <TableColumn prefWidth="75.0" text="ID">
+                <cellValueFactory>
+                    <PropertyValueFactory property="bookingId"/>
+                </cellValueFactory>
+            </TableColumn>
+            <TableColumn prefWidth="75.0" text="Клиент">
+                <cellValueFactory>
+                    <PropertyValueFactory property="client"/>
+                </cellValueFactory>
+            </TableColumn>
+            <TableColumn prefWidth="75.0" text="Номер">
+                <cellValueFactory>
+                    <PropertyValueFactory property="room"/>
+                </cellValueFactory>
+            </TableColumn>
+            <TableColumn prefWidth="75.0" text="Заезд">
+                <cellValueFactory>
+                    <PropertyValueFactory property="checkInDate"/>
+                </cellValueFactory>
+            </TableColumn>
+            <TableColumn prefWidth="75.0" text="Выезд">
+                <cellValueFactory>
+                    <PropertyValueFactory property="checkOutDate"/>
+                </cellValueFactory>
+            </TableColumn>
+            <TableColumn prefWidth="75.0" text="Сумма">
+                <cellValueFactory>
+                    <PropertyValueFactory property="totalPrice"/>
+                </cellValueFactory>
+            </TableColumn>
+            <TableColumn prefWidth="75.0" text="Статус">
+                <cellValueFactory>
+                    <PropertyValueFactory property="status"/>
+                </cellValueFactory>
+            </TableColumn>
+        </columns>
+      </TableView>
+   </children>
+</VBox>

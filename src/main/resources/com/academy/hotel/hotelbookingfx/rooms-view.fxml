@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<?import javafx.scene.control.cell.PropertyValueFactory?>
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.academy.hotel.hotelbookingfx.controller.RoomsController"
+      prefHeight="400.0" prefWidth="600.0">
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label text="Поиск:" />
+        <TextField fx:id="searchField" promptText="Номер комнаты"/>
+        <Button text="Найти" />
+        <Button text="Добавить номер" onAction="#handleAddRoom"/>
+    </HBox>
+
+    <TableView fx:id="roomsTable">
+        <columns>
+            <TableColumn text="ID" prefWidth="50"/>
+            <TableColumn text="Номер" prefWidth="100"/>
+            <TableColumn text="Тип" prefWidth="120"/>
+            <TableColumn text="Цена (руб)" prefWidth="100"/>
+            <TableColumn text="Статус" prefWidth="100"/>
+        </columns>
+    </TableView>
+
+</VBox>
