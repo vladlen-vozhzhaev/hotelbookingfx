@@ -31,7 +31,7 @@ public class ClientsController implements Initializable {
 
     @Override
     public void initialize(URL url, ResourceBundle resourceBundle) {
-        clientRepository = new ClientRepository();
+        clientRepository = ClientRepository.getInstance();
         clientList = FXCollections.observableArrayList();
 
         setupTableColumns();

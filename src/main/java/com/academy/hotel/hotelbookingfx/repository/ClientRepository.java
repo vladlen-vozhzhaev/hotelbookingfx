@@ -11,6 +11,14 @@ import java.util.stream.Collectors;
 public class ClientRepository {
     private List<Client> clients = new ArrayList<>();
 
+    private static class Holder{
+        private static final ClientRepository INSTANCE = new ClientRepository();
+    }
+
+    public static ClientRepository getInstance(){
+        return ClientRepository.Holder.INSTANCE;
+    }
+
     public Client save(Client client) {
         clients.add(client);
         return client;

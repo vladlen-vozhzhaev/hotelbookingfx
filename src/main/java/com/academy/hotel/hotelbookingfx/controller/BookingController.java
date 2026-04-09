@@ -30,8 +30,8 @@ public class BookingController {
 
     public void initialize(){
         bookingRepository = new BookingRepository();
-        roomRepository = new RoomRepository();
-        clientRepository = new ClientRepository();
+        roomRepository = RoomRepository.getInstance();
+        clientRepository = ClientRepository.getInstance();
         bookingsList = FXCollections.observableArrayList();
 
         setupTableColumns();

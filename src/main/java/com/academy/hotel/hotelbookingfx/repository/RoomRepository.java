@@ -10,6 +10,14 @@ import java.util.stream.Collectors;
 public class RoomRepository {
     private List<Room> rooms = new ArrayList<>();
 
+    private static class Holder{
+        private static final RoomRepository INSTANCE = new RoomRepository();
+    }
+
+    public static RoomRepository getInstance(){
+        return Holder.INSTANCE;
+    }
+
     public Room save(Room room){
         rooms.add(room);
         return room;
